@@ -1,6 +1,8 @@
 ## Test user to user relation
-A) Regular users follow/unfollow regular users/recipe providers/store owner 1. Regular user goes to their pro le page
+A) Regular users follow/unfollow regular users/recipe providers/store owner 
+1. Regular user goes to their profile page
 2. Regular user clicks follow/unfollow button in the profile page
+
 B) All types of users can send message to any registered users
 1. User goes to pro le page of other users
 2. User types message into the input  eld under the ‘Leave me a message’ button 3. User clicks the ‘Leave me a message’ button and the message sends.
