@@ -146,3 +146,4 @@ No relation to others, because this is not a human user
 1.	Recipe has comments and likes
 2.	Store has comments and likes
 3.	Product has comments and likes
+
